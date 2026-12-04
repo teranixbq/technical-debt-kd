@@ -1,0 +1,68 @@
+title	doi
+Large language model ChatGPT versus small deep learning models for self‐admitted technical debt detection: Why not together?	10.1002/spe.3360
+TD-Suite: All Batteries Included Framework for Technical Debt Classification	10.1007/978-3-032-22375-3_9
+Identifying Self-admitted Technical Debt with Context-Based Ladder Network	10.1007/978-981-99-8184-7_7
+A two-stage approach for identifying and interpreting self-admitted technical debt	10.1007/s10489-023-04941-6
+Self-admitted technical debt in R: detection and causes	10.1007/s10515-022-00358-6
+Distilled GPT for source code summarization	10.1007/s10515-024-00421-4
+PIONEER: improving the robustness of student models when compressing pre-trained models of code	10.1007/s10515-025-00560-2
+Lightweight vulnerability detection algorithm based on adaptive multi-level fusion knowledge distillation	10.1007/s10586-026-06627-3
+An empirical study on self-admitted technical debt in Dockerfiles	10.1007/s10664-021-10081-7
+DebtFree: minimizing labeling cost in self-admitted technical debt identification using semi-supervised learning	10.1007/s10664-022-10121-w
+Identifying self-admitted technical debt in issue tracking systems using machine learning	10.1007/s10664-022-10128-3
+On the documentation of self-admitted technical debt in issues	10.1007/s10664-022-10203-9
+Automatic identification of self-admitted technical debt from four different sources	10.1007/s10664-023-10297-9
+Detection, classification and prevalence of self-admitted aging debt	10.1007/s10664-025-10696-0
+Exploring and improving knowledge distillation for pre-trained code models	10.1007/s10664-026-10880-w
+Revisit and distill: knowledge distillation for cybersecurity language models	10.1007/s12243-026-01228-y
+An empirical study on self-admitted technical debt in modern code review	10.1016/j.infsof.2022.106855
+Detecting multi-type self-admitted technical debt with generative adversarial network-based neural networks	10.1016/j.infsof.2023.107190
+Binary and multi-class classification of Self-Admitted Technical Debt: How far can we go?	10.1016/j.infsof.2025.107862
+Exploiting gated graph neural network for detecting and explaining self-admitted technical debts	10.1016/j.jss.2022.111219
+SCGRU: A general approach for identifying multiple classes of self-admitted technical debt with text generation oversampling	10.1016/j.jss.2022.111514
+Leveraging multi-task learning to fine-tune RoBERTa for self-admitted technical debt identification and classification	10.1016/j.jss.2025.112629
+A metamorphic testing perspective on knowledge distillation for language models of code: Does the student deeply mimic the teacher?	10.1016/j.jss.2026.112952
+Comparative evaluation of lexical machine learning, CodeBERT fine-tuning, prompt-based large language models, and retrieval-augmented generation for self-admitted technical debt detection	10.1038/s41598-026-80404-5
+Deep Learning and Data Augmentation for Detecting Self-Admitted Technical Debt	10.1109/apsec65559.2024.00022
+Transfer-Guided Konwledge Distillation for Enhancing Cross-Project Vulnerability Detection	10.1109/ccns66849.2025.11337967
+Hybrid BERT, CNN-BILSTM Model for Detecting Self-Admitted Technical Debt in Software Development	10.1109/icca65395.2025.11011073
+Leveraging Context Information for Self-Admitted Technical Debt Detection	10.1109/icpc66645.2025.00018
+Metamorphic-Based Many-Objective Distillation of LLMs for Code-Related Tasks	10.1109/icse55347.2025.00230
+DebtViz: A Tool for Identifying, Measuring, Visualizing, and Monitoring Self-Admitted Technical Debt	10.1109/icsme58846.2023.00072
+Automated Identification and Prioritization of Self-Admitted Technical Debt Using NLP Word Embeddings	10.1109/icssas57918.2023.10331839
+Descriptor: C++ Self-Admitted Technical Debt Dataset (CppSATD)	10.1109/ieeedata.2025.3576339
+Self-Admitted Technical Debts Identification: How Far Are We?	10.1109/saner60148.2024.00087
+On the Compression of Language Models for Code: An Empirical Study on CodeBERT	10.1109/saner64311.2025.00010
+Automated Self-Admitted Technical Debt Tracking at Commit-Level: A Language-independent Approach	10.1109/techdebt59074.2023.00009
+Measuring Improvement of F1-Scores in Detection of Self-Admitted Technical Debt	10.1109/techdebt59074.2023.00011
+"KDSA
+                    ‐
+                    VD
+                    : Optimizing Cross‐Project Vulnerability Detection Through Dual‐Driven Fusion of Knowledge Distillation and Structural Alignment"	10.1111/exsy.70327
+An empirical study on self-admitted technical debt (SATD) detection with large language models	10.1117/12.3112488
+RESEARCH NOTES: Multiclass Classification for Self-Admitted Technical Debt via Large Pre-Trained Language Model	10.1142/s0218194025500238
+Investigating the Effect of Class Imbalance on the Performance of Self-Admitted Technical Debt Prediction Models	10.1142/s0218194026500531
+WeakSATD	10.1145/3524842.3528469
+PILOT	10.1145/3524843.3528093
+Compressing Pre-trained Models of Code into 3 MB	10.1145/3551349.3556964
+Greening Large Language Models of Code	10.1145/3639475.3640097
+SATDAUG - A Balanced and Augmented Dataset for Detecting Self-Admitted Technical Debt	10.1145/3643991.3644880
+IMPACT: Identifying and Classifying Multiple Sourced and Categorized Self-Admitted Technical Debts	10.1145/3747180
+An Empirical Study of Self-Admitted Technical Debt in Machine Learning Software	10.1145/3785001
+Lightweight Knowledge Distillation for Multi-label Code Comment Classification	10.1145/3786164.3794836
+TraCC: Efficient Multi-Label Code Comment Classification Through Knowledge Distillation and Adaptive Thresholding	10.1145/3786164.3794838
+Understanding Self-Admitted Technical Debt in Test Code: An Empirical Study	10.1145/3786791
+Multi-Artifact Analysis of Self-Admitted Technical Debt in Scientific Software	10.1145/3815572.3815759
+Characterizing and Classifying Self-Admitted Technical Debt in Infrastructure-as-Code	10.1145/3848031
+Self-admitted technical debt classification using natural language processing word embeddings	10.11591/ijece.v13i2.pp2142-2155
+Lightweight Code Smell Prioritization via Knowledge Distillation from Deep Learning Models	10.22266/ijies2026.0930.29
+Empirical Research for Self-Admitted Technical Debt Detection in Blockchain Software Projects	10.23940/ijpe.22.03.p1.149157
+Deep neural network ensembles for detecting self-admitted technical debt	10.3233/jifs-211273
+Detecting Self-Admitted Technical Debts via Prompt-Based Method in Issue-Tracking Systems	10.3390/electronics13234700
+Investigation on Self-Admitted Technical Debt in Open-Source Blockchain Projects	10.3390/fi15070232
+Distilled and Contextualized Neural Models Benchmarked for Vulnerable Function Detection	10.3390/math10234482
+Automated Classification of Self-Admitted Technical Debt Using Advanced Word Embedding Techniques	10.47852/bonviewjcce52025976
+An Empirical Study of Gradient-based Explainability Techniques for Self-admitted Technical Debt Detection	10.53106/160792642022052303021
+Deep Learning-Based Self-Admitted Technical Debt Detection Empirical Research	10.53106/160792642023072404015
+Comparing TF-IDF, Sentence-BERT, and LSTM for Self-Admitted Technical Debt Classification	10.5753/eniac.2026.31301
+On the Identification of Self-Admitted Technical Debt with Large Language Models	10.5753/sbes.2024.3588

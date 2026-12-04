@@ -1,0 +1,96 @@
+{
+  "run": {
+    "model": "teacher",
+    "protocol": "satd-text-10fold-v1",
+    "fold": 3,
+    "manifest_sha256": "a589ac48823034077671b84ee8ff4401e74c9cae4445e1ff572d60ce8046d9e2",
+    "seed": 42,
+    "epochs": 5,
+    "optimizer": "Adam",
+    "lr": 2e-05,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_length": 128,
+    "torch_version": "2.11.0+cu130",
+    "device": "cuda:0",
+    "gpu_count": 2,
+    "gpu_ids": [
+      0,
+      1
+    ],
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "model_name": "microsoft/codebert-base",
+    "parameters": 124649477,
+    "training_seconds": 4183.96827668,
+    "best_epoch": 2
+  },
+  "macro_f1": 0.5227893002166485,
+  "mcc": 0.5734264592571046,
+  "labels": [
+    "non_debt",
+    "code/design_debt",
+    "requirement_debt",
+    "documentation_debt",
+    "test_debt"
+  ],
+  "per_class": {
+    "non_debt": {
+      "f1": 0.9611202378158492,
+      "support": 6402
+    },
+    "code/design_debt": {
+      "f1": 0.5972222222222222,
+      "support": 545
+    },
+    "requirement_debt": {
+      "f1": 0.125,
+      "support": 70
+    },
+    "documentation_debt": {
+      "f1": 0.5072463768115942,
+      "support": 73
+    },
+    "test_debt": {
+      "f1": 0.4233576642335766,
+      "support": 55
+    }
+  },
+  "confusion_matrix": [
+    [
+      6143,
+      189,
+      0,
+      28,
+      42
+    ],
+    [
+      185,
+      344,
+      4,
+      2,
+      10
+    ],
+    [
+      8,
+      56,
+      5,
+      0,
+      1
+    ],
+    [
+      26,
+      11,
+      1,
+      35,
+      0
+    ],
+    [
+      19,
+      7,
+      0,
+      0,
+      29
+    ]
+  ]
+}

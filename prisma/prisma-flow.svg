@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" aria-labelledby="title desc">
+<title id="title">Alur seleksi PRISMA 2020</title>
+<desc id="desc">Rekaman yang teridentifikasi, deduplikasi, skrining, laporan yang dicari dan didapat, serta inklusi.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#526175"/></marker></defs>
+<rect width="760" height="440" rx="10" fill="#f6f8fb"/>
+<text x="24" y="35" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold">Seleksi publikasi</text>
+<text x="24" y="56" fill="#405267" font-family="DejaVu Sans,sans-serif" font-size="13">SATD multikelas dan distilasi  •  30 Nov 2021–30 Nov 2026</text>
+<rect x="24" y="74" width="391" height="52" rx="6" fill="#ffffff" stroke="#76869b"/>
+<text x="37" y="95" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Rekaman teridentifikasi</text>
+<text x="37" y="115" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">380</text>
+<path d="M218 127 L218 145" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="24" y="146" width="391" height="52" rx="6" fill="#ffffff" stroke="#76869b"/>
+<text x="37" y="167" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Rekaman unik diskrining</text>
+<text x="37" y="187" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">253</text>
+<path d="M218 199 L218 217" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="24" y="218" width="391" height="52" rx="6" fill="#ffffff" stroke="#76869b"/>
+<text x="37" y="239" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Laporan dicari</text>
+<text x="37" y="259" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">64</text>
+<path d="M218 271 L218 289" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="24" y="290" width="391" height="52" rx="6" fill="#ffffff" stroke="#76869b"/>
+<text x="37" y="311" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Teks penuh dinilai</text>
+<text x="37" y="331" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">32</text>
+<path d="M218 343 L218 361" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="24" y="362" width="391" height="52" rx="6" fill="#ffffff" stroke="#76869b"/>
+<text x="37" y="383" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Publikasi masuk sintesis</text>
+<text x="37" y="403" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">27 (SATD 23  |  metode 4)</text>
+<rect x="473" y="74" width="263" height="52" rx="6" fill="#fff7eb" stroke="#76869b"/>
+<text x="486" y="95" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Duplikat digabung</text>
+<text x="486" y="115" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">127</text>
+<path d="M417 100 L471 100" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="473" y="146" width="263" height="52" rx="6" fill="#fff7eb" stroke="#76869b"/>
+<text x="486" y="167" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Gugur sebelum pengambilan</text>
+<text x="486" y="187" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">189</text>
+<path d="M417 172 L471 172" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="473" y="218" width="263" height="52" rx="6" fill="#fff7eb" stroke="#76869b"/>
+<text x="486" y="239" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Teks penuh tidak diperoleh</text>
+<text x="486" y="259" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">32</text>
+<path d="M417 244 L471 244" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="473" y="290" width="263" height="52" rx="6" fill="#fff7eb" stroke="#76869b"/>
+<text x="486" y="311" fill="#142b3d" font-family="DejaVu Sans,sans-serif" font-size="14">Gugur setelah penilaian</text>
+<text x="486" y="331" fill="#135867" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">5</text>
+<path d="M417 316 L471 316" fill="none" stroke="#526175" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>

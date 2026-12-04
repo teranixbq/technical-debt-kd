@@ -1,0 +1,28 @@
+title	doi
+TD-Suite: All Batteries Included Framework for Technical Debt Classification	10.1007/978-3-032-22375-3_9
+Self-admitted technical debt in R: detection and causes	10.1007/s10515-022-00358-6
+Distilled GPT for source code summarization	10.1007/s10515-024-00421-4
+An empirical study on self-admitted technical debt in Dockerfiles	10.1007/s10664-021-10081-7
+DebtFree: minimizing labeling cost in self-admitted technical debt identification using semi-supervised learning	10.1007/s10664-022-10121-w
+Identifying self-admitted technical debt in issue tracking systems using machine learning	10.1007/s10664-022-10128-3
+Automatic identification of self-admitted technical debt from four different sources	10.1007/s10664-023-10297-9
+Detection, classification and prevalence of self-admitted aging debt	10.1007/s10664-025-10696-0
+Binary and multi-class classification of Self-Admitted Technical Debt: How far can we go?	10.1016/j.infsof.2025.107862
+Comparative evaluation of lexical machine learning, CodeBERT fine-tuning, prompt-based large language models, and retrieval-augmented generation for self-admitted technical debt detection	10.1038/s41598-026-80404-5
+Deep Learning and Data Augmentation for Detecting Self-Admitted Technical Debt	10.1109/apsec65559.2024.00022
+DebtViz: A Tool for Identifying, Measuring, Visualizing, and Monitoring Self-Admitted Technical Debt	10.1109/icsme58846.2023.00072
+On the Compression of Language Models for Code: An Empirical Study on CodeBERT	10.1109/saner64311.2025.00010
+Measuring Improvement of F1-Scores in Detection of Self-Admitted Technical Debt	10.1109/techdebt59074.2023.00011
+Compressing Pre-trained Models of Code into 3 MB	10.1145/3551349.3556964
+Greening Large Language Models of Code	10.1145/3639475.3640097
+SATDAUG - A Balanced and Augmented Dataset for Detecting Self-Admitted Technical Debt	10.1145/3643991.3644880
+Understanding Self-Admitted Technical Debt in Test Code: An Empirical Study	10.1145/3786791
+Multi-Artifact Analysis of Self-Admitted Technical Debt in Scientific Software	10.1145/3815572.3815759
+Self-admitted technical debt classification using natural language processing word embeddings	10.11591/ijece.v13i2.pp2142-2155
+Detecting Self-Admitted Technical Debts via Prompt-Based Method in Issue-Tracking Systems	10.3390/electronics13234700
+Investigation on Self-Admitted Technical Debt in Open-Source Blockchain Projects	10.3390/fi15070232
+Automated Classification of Self-Admitted Technical Debt Using Advanced Word Embedding Techniques	10.47852/bonviewjcce52025976
+An Empirical Study of Gradient-based Explainability Techniques for Self-admitted Technical Debt Detection	10.53106/160792642022052303021
+Deep Learning-Based Self-Admitted Technical Debt Detection Empirical Research	10.53106/160792642023072404015
+Comparing TF-IDF, Sentence-BERT, and LSTM for Self-Admitted Technical Debt Classification	10.5753/eniac.2026.31301
+On the Identification of Self-Admitted Technical Debt with Large Language Models	10.5753/sbes.2024.3588
